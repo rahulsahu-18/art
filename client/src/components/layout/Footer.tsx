@@ -58,10 +58,10 @@ const Footer = () => {
 
         <div className="mt-8 pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-muted-foreground">
-            © 2024 Payal's Art & Craft. All rights reserved.
+            © 2026 Payal's Art & Craft. All rights reserved.
           </p>
           <p className="text-sm text-muted-foreground flex items-center gap-1">
-            Made with <Heart className="h-3 w-3 text-primary fill-primary" /> by Payal
+            Made with <Heart className="h-3 w-3 text-primary fill-primary" /> by Rahul
           </p>
         </div>
       </div>

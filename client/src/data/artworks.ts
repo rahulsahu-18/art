@@ -14,15 +14,15 @@ export const artworks: Artwork[] = [
     title: "Miniature Garden House",
     category: "Miniatures",
     description: "A delicate handcrafted miniature garden house made with polymer clay and natural materials. Each tiny detail is carefully sculpted to create a magical fairy-tale atmosphere.",
-    image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=600&h=600&fit=crop",
+    image: "https://i.ibb.co/Z6wYLdYx/image.png",
     featured: true,
   },
   {
     id: "2",
-    title: "Pressed Flower Frame",
+    title: "Obviously mu hauchi gote jhia ta mora bhao khaibata swabhabik😎",
     category: "Wall Art",
     description: "Beautiful pressed wildflowers arranged in a vintage wooden frame. Each piece captures the ephemeral beauty of nature preserved forever.",
-    image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600&h=600&fit=crop",
+    image: "https://i.ibb.co/1tKyVJjM/image.png",
     featured: true,
   },
   {
@@ -68,9 +68,17 @@ export const artworks: Artwork[] = [
   {
     id: "8",
     title: "Scented Soy Candles",
-    category: "Home Decor",
+    category: "Miniatures",
     description: "Hand-poured soy candles with natural essential oils. Each candle burns cleanly and fills your space with calming aromas.",
-    image: "https://images.unsplash.com/photo-1602028915047-37269d1a73f7?w=600&h=600&fit=crop",
+    image: "https://i.ibb.co/vCCzZt0S/image.png",
+    featured: false,
+  },
+  {
+    id: "9",
+    title: "Scented Soy Candles",
+    category: "Miniatures",
+    description: "Hand-poured soy candles with natural essential oils. Each candle burns cleanly and fills your space with calming aromas.",
+    image: "https://i.ibb.co/mrddw0nk/image.png",
     featured: false,
   },
 ];
